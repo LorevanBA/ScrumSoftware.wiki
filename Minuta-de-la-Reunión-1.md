@@ -21,9 +21,11 @@ Aprobación de las minutas
 * Estudio de página principal.
 * Diseño UX/ UI
 * Base de datos
-
-Asuntos pendientes
 * Crear issus de fron end
 * Subir los documentos asignados.
+* Análisis de funcionalidades Front end
+
+
+
 
 
