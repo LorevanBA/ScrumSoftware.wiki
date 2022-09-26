@@ -1,7 +1,7 @@
 > Llamada al orden
 Tuvo lugar una reunión del Scrum en meet el 25/09/22 19:00 hs.
 
-Asistentes
+Asistentes:
 Chistian Murua
 Delfina Aricoma
 Edgardo Valle
