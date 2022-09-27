@@ -1,6 +1,6 @@
 > ## REGISTRO DE REUNIÓN DEL SCRUM TEAM el 25/09/22 19:00 hs.
 
-### * ASISTENTES:
+####  ASISTENTES:
   - Christian Murua
   - Delfina Aricoma
   - Edgardo Valle
