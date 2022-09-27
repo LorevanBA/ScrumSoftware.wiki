@@ -13,11 +13,11 @@
   - Lucas Villalba
 
 * TEMAS TRATADOS:
-   - CONVENIO PARA LA IDEA DEL PROYECTO.
+   - 1. CONVENIO PARA LA IDEA DEL PROYECTO.
 
-   - PROPÓSITO DEL PROYECTO 
+   - 2. PROPÓSITO DEL PROYECTO 
 
-   - ASIGNACIÓN DE TAREAS:
+   - 3. ASIGNACIÓN DE TAREAS:
      - #1 Creación del Proyecto en Github
      - #2 Definir Requerimientos en Documento IEEE 830
      - #3 Crear Historias de Usuario 
