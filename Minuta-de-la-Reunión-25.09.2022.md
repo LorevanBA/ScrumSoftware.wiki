@@ -15,9 +15,9 @@
 * TEMAS TRATADOS:
    - 1-CONVENIO PARA LA IDEA DEL PROYECTO.
 
-   - 2) PROPÓSITO DEL PROYECTO 
+   - 2-PROPÓSITO DEL PROYECTO 
 
-   - 3) ASIGNACIÓN DE TAREAS:
+   - 3-ASIGNACIÓN DE TAREAS:
      - #1 Creación del Proyecto en Github
      - #2 Definir Requerimientos en Documento IEEE 830
      - #3 Crear Historias de Usuario 
