@@ -1,30 +1,32 @@
-> Tuvo lugar una reunión del Scrum en meet el 25/09/22 19:00 hs.
+> REGISTRO DE REUNIÓN DEL SCRUM TEAM el 25/09/22 19:00 hs.
 
-Asistentes:
-Chistian Murua
+* ASISTENTES:
+Christian Murua
 Delfina Aricoma
 Edgardo Valle
-Fenando Veraza
+Fernando Veraza
 Lorena Delgado
 Luana Albornoz
-Matias Oscar Varela
-Patloma Montani
-Veronica Vargas
+Matías Oscar Varela
+Paloma Montani
+Verónica Vargas
 
+* TEMAS TRATADOS:
+1. CONVENIO PARA LA IDEA DEL PROYECTO.
 
-Aprobación de las minutas
-1. Convenio para la idea de página.
-2. Asignación de tareas principales:
-* Minutas de las reuniones
-* Historias de usuarios
-* Estudio de página principal.
-* Diseño UX/ UI
-* Base de datos
-* Crear issus de fron end
-* Subir los documentos asignados.
-* Análisis de funcionalidades Front end
+2. PROPÓSITO DEL PROYECTO 
 
-
+3- ASIGNACIÓN DE TAREAS:
+#1 - Creación del Proyecto en Github
+#2 - Definir Requerimientos en Documento IEEE 830
+#3 - Crear Historias de Usuario 
+#4 - Subir archivos a carpeta "Documentación" en Github
+#5 - Generar Mapa de Sitio
+#6 - Diseño UX/UI
+#7 - Análisis de funcionalidades del Frontend
+#8 - Diseño de Base de Datos
+#9 - Registro de Meeting 25/09/2022 en la Wiki de Github
+#10 - Diseño de estructura HTML
 
 
 
