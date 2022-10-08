@@ -1,6 +1,6 @@
-## REGISTRO DE REUNIÓN DEL SCRUM TEAM el 03/10/22 19:00 hs.
+> ## REGISTRO DE REUNIÓN DEL SCRUM TEAM el 03/10/22 19:00 hs.
 
-### ASISTENTES:
+#### ASISTENTES:
 - Christian Murua
 - Lorena Delgado
 - Matías Oscar Varela
