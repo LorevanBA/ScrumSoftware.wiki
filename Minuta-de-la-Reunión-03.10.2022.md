@@ -1,14 +1,14 @@
+## REGISTRO DE REUNIÓN DEL SCRUM TEAM el 03/10/22 19:00 hs.
+
+
 ASISTENTES:
 Christian Murua
-Delfina Aricoma
-Edgardo Valle
-Fernando Veraza
 Lorena Delgado
-Luana Albornoz
 Matías Oscar Varela
-Paloma Montani
 Verónica Vargas
-Lucas Villalba
+
+
+
 TEMAS TRATADOS:
 - 1-CONVENIO PARA LA IDEA DEL PROYECTO.
 - 2-PROPÓSITO DEL PROYECTO
