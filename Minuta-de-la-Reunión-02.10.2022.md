@@ -8,6 +8,7 @@
   - Paloma Montani
   - Verónica Vargas
   - Lucas Villalba
+  - Colqui Sueldo Alejandra
 
 #### TEMAS TRATADOS:
 #####   - 1-Aclaracion de los proyectos asignados.
