@@ -1,7 +1,9 @@
 > ## REGISTRO DE REUNIÓN DEL SCRUM TEAM el 25/09/22 19:00 hs.
 
 ####  ASISTENTES:
+
   - Christian Murua
+  - Colqui Sueldo Alejandra
   - Delfina Aricoma
   - Edgardo Valle
   - Fernando Veraza
