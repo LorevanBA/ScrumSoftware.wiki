@@ -9,7 +9,7 @@ Falta:
 * crear una wiki
 * crear historias de usuarios.
 
-## DAILY
+# DAILY
 Registros de las meetings hechas por el scrum:
 ***
 ###  Meeting 1 - 25/09/22
@@ -69,3 +69,9 @@ Matías Oscar Varela
 Verónica Vargas
 ### Temas Tratados:
 PLANIFICACIÓN DE REQUERIMIENTOS DEL SISTEMA. PUESTA EN COMÚN DE FUNCIONALIDADES DEL SOFTWARE. DEFINICIÓN DE COMPONENTES DE LOS MÓDULOS DEL SISTEMA.
+
+
+# Review Sprint 0
+sábado, 22 octubre 2022
+
+* Revisión de todo lo que corresponde al sprint 0, con revisión de las pagina y documentos.
