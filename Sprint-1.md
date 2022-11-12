@@ -1,4 +1,4 @@
-Realizado:
+# Realizado:
 * Estructura de carpetas de la web, donde estan los archivos CSS.
 * Estructura semantica en todas las paginas web de la aplicacion.
 * Navegacion funcional de la web
