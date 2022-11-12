@@ -71,7 +71,15 @@ Verónica Vargas
 PLANIFICACIÓN DE REQUERIMIENTOS DEL SISTEMA. PUESTA EN COMÚN DE FUNCIONALIDADES DEL SOFTWARE. DEFINICIÓN DE COMPONENTES DE LOS MÓDULOS DEL SISTEMA.
 
 
+***
+
 # Review Sprint 0
 sábado, 22 octubre 2022
 
 * Revisión de todo lo que corresponde al sprint 0, con revisión de las pagina y documentos.
+
+
+***
+
+# Retrospectiva sprint 0:
+[Retrospective](https://ideaboardz.com/for/Retrospective/4722769)
