@@ -1,0 +1,1 @@
+Registros de las meetings hechas por el scrum
