@@ -1,1 +1,0 @@
-Las actividades realizadas para el sprint 0
