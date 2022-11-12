@@ -1,5 +1,5 @@
 ## Review Sprint 0
-Domingo, 30 octubre 2022
+sábado, 22 octubre 2022
 
 * Revisión de todo lo que corresponde al sprint 0, con revision de pagina y documentos.
 
