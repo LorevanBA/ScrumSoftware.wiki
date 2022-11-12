@@ -4,6 +4,7 @@ Realizado:
 * Navegacion funcional de la web
 * Agregar estilos CSS
 * implementación MVC: Modelo o  Vista o Controlador
+
 Falta:
 * crear web responsive.
 * Logra agregar Bootstrap
