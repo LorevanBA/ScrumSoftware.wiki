@@ -2,7 +2,7 @@ Welcome to the ScrumSoftware wiki!
 se registrara las meetings, todos los del grupo pueden editarlo.
 
 
-[Daily](https://github.com/LorevanBA/ScrumSoftware/wiki/Daily)
+
 
 [Documentos](https://github.com/LorevanBA/ScrumSoftware/wiki/DOCUMENTOS-DE-TRABAJO)
 
