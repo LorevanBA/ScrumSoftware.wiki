@@ -1,4 +1,4 @@
-Las actividades realizadas para el sprint 0
+# Las actividades realizadas para el sprint 0
 * Planeación general del proyecto.
 * Issues de historias de usuarios.
 * Subida de documentos.
