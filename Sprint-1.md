@@ -26,3 +26,21 @@ Domingo, 30 octubre 2022
 * Revisión de navegación y bootstrap
 
 * Revisión de diagramas y resto de puntos del Sprint 1 y 0 no terminados, se acumulan al próximo sprint.
+
+***
+
+
+# Daily
+Comunicación WhatsApp:
+
+## 1 Y 2/11/22
+Devolución y discusión sobre el sprint 1 y 0.
+
+## 06/11/22
+cambio de documento de inventario.
+
+## 11/11/22 
+creación del crud, arreglo de la wiki. Arreglo de issues.
+
+## 12/11/22 
+arreglo de la wiki. Orden de archivos y material en github.
