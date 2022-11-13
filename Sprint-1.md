@@ -46,6 +46,7 @@ Comunicación mediante WhatsApp:
 ## 13/11/22 meeting
 * Revisión de lo echo y arreglo de lo que falta para cerrar el sprint 1.
 
+
 ***
 
 # Retrospective
