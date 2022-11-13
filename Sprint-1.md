@@ -44,3 +44,9 @@ creación del crud, arreglo de la wiki. Arreglo de issues.
 
 ## 12/11/22 
 arreglo de la wiki. Orden de archivos y material en github.
+
+
+***
+
+# Restrospectiva
+[Retrospectiva sprint 1](https://ideaboardz.com/for/Retrospectiva%20sprint%201%20/4722910)
