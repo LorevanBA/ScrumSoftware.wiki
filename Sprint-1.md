@@ -42,6 +42,9 @@ Comunicación mediante WhatsApp:
 ## 12/11/22 
 * Se ordena la wiki. Orden de las carpetas y archivos en la rama Main de GitHub.
 
+## 13/11/22 meeting
+* Revisión de lo echo y arreglo de lo que falta para cerrar el sprint 1.
+
 ***
 
 # Retrospective
