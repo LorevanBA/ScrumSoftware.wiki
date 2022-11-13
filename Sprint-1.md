@@ -10,6 +10,7 @@ Falta:
 * Lograr agregar Bootstrap.
 * Lograr diseñar el modelo de datos lógico.
 * Diseñar el diagrama de clases.
+* mejorar la imput del menu
 
 Esta en proceso:
 * Diseñar el modelo de datos conceptual.
