@@ -7,6 +7,12 @@ Alejandra poner el contenir fluid a los archivos front.
 Lucas hiso el scrip base de datos, falta el comitt.
 Edgardo back end de la base de datos. Loguin activo.
 Paloma Wordpress, retocar el front.
+Lorena: diagrama casos de uso.
 
 
+***
 
+
+# Retrsopectiva 
+
+[Retrospective sprint 2](https://ideaboardz.com/for/Retrospectiva%20sprint%202/4723077)
