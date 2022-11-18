@@ -15,3 +15,9 @@
 # Retrospectiva 
 
 [Retrospectiva Sprint 2](https://ideaboardz.com/for/Retrospectiva%20sprint%202/4723077)
+
+***
+
+
+# WordPress
+[pagina de Wordpress](http://c1781777.ferozo.com/scrumsoftware/)
