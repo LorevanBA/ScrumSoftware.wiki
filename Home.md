@@ -10,3 +10,4 @@ se registrara las meetings, todos los del grupo pueden editarlo.
 
 # [Sprint 1](https://github.com/LorevanBA/ScrumSoftware/wiki/Sprint-1)
 
+# [Sprint 2](https://github.com/LorevanBA/ScrumSoftware/wiki/Sprint-2)
