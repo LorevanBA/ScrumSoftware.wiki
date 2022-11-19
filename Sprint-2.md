@@ -10,7 +10,7 @@
 * Lorena: Realizara Diagrama casos de uso.
 * Matias: Realizara subida de las modificaciones y actualizaciones a la Rama principal.
 ## Meeting 18/11/22.
-### Edición de pagina WordPress
+### Edición de pagina WordPress - Reunión por meet
 Los miembros deben editar la página según el contenido solicitado.
 
 ***
