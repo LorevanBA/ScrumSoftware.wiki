@@ -24,3 +24,9 @@ Los miembros deben editar la página según el contenido solicitado.
 
 # WordPress
 [pagina de Wordpress](http://c1781777.ferozo.com/scrumsoftware/)
+
+
+***
+
+#Pagina Tu Stock Online
+[Tustockonline](https://stockonline.netlify.app/)
